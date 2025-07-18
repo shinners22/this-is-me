@@ -38,7 +38,6 @@ export default function Chatbot() {
               width="100%"
               style={{height: '100%', minHeight: '700px'}}
               frameBorder="0"
-              title="Yiran's Chatbot"
             />
           </div>
         </div>
