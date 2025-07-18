@@ -102,5 +102,6 @@ Preferred communication style: Simple, everyday language.
 - **Smooth Scrolling**: Navigation with smooth scroll behavior
 - **Professional Portfolio**: Comprehensive display of skills and experience
 - **Modern UI**: Clean, professional design with shadcn/ui components
+- **Interactive Chatbot**: Integrated chatbot page with iframe for visitor interaction
 
 The application is designed to be easily deployable on Replit with automatic environment setup and includes all necessary configuration files for immediate development and deployment.
