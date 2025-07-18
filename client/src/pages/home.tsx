@@ -73,6 +73,12 @@ export default function Home() {
               >
                 Contact
               </button>
+              <a 
+                href="/chatbot"
+                className="text-gray-600 hover:text-blue-600 transition-colors"
+              >
+                Yiran's Chatbot
+              </a>
             </div>
           </div>
         </div>
